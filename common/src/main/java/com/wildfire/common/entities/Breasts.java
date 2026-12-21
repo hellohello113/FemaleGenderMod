@@ -51,7 +51,7 @@ public record Breasts(
     public static final ConfigKey<Float> BREASTS_OFFSET_X = ConfigKey.create(0.0F, -1, 1);
     public static final ConfigKey<Float> BREASTS_OFFSET_Y = ConfigKey.create(0.0F, -1, 1);
     public static final ConfigKey<Float> BREASTS_OFFSET_Z = ConfigKey.create(0.0F, -1, 0);
-    public static final ConfigKey<Float> BUST_SIZE = ConfigKey.create(0.6F, 0, 0.8F);
+    public static final ConfigKey<Float> BUST_SIZE = ConfigKey.create(0.6F, 0, 1.0F);
     public static final ConfigKey<Float> BREASTS_CLEAVAGE = ConfigKey.create(0, 0, 0.1F);
 
     //TODO: Once we remove the legacy codec, maybe we want to change the config value for offsets to be of a Vector3f, and then have this OFFSET_CODEC be the legacy way
